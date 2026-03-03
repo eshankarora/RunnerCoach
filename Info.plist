@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+	<!-- ── Bundle identity ──────────────────────────────────────────── -->
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>RunnerCoach</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+
+	<!-- ── Privacy usage descriptions (required or the app crashes) ── -->
+	<key>NSHealthShareUsageDescription</key>
+	<string>RunnerCoach reads heart rate, distance and cadence from Apple Health to deliver real-time coaching cues while you run. Your raw health data never leaves your device.</string>
+
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>RunnerCoach uses location to keep coaching active when your screen is locked, and as a pace fallback when HealthKit data is delayed.</string>
+
+	<key>NSMicrophoneUsageDescription</key>
+	<string>RunnerCoach uses the microphone so you can ask your AI coach a question hands-free while running.</string>
+
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>RunnerCoach transcribes your spoken questions and sends them to the AI coach for real-time answers.</string>
+
+	<!-- ── Privacy: Bluetooth ───────────────────────────────────────── -->
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>RunnerCoach connects to your Garmin watch over Bluetooth to receive live heart rate data during your run.</string>
+
+	<!-- ── Privacy: Motion & Fitness ────────────────────────────────── -->
+	<key>NSMotionUsageDescription</key>
+	<string>RunnerCoach uses the motion sensor to measure your running distance and cadence — works indoors and outdoors without GPS.</string>
+
+	<!-- ── Background modes ──────────────────────────────────────────── -->
+	<!-- "audio"            → AVSpeechSynthesizer speaks with screen locked -->
+	<!-- "location"         → keeps the app process alive during a run      -->
+	<!-- "bluetooth-central"→ maintains BLE connection to Garmin watch      -->
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+		<string>location</string>
+		<string>bluetooth-central</string>
+	</array>
+
+	<!-- ── SwiftUI scene lifecycle ───────────────────────────────────── -->
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+		<key>UISceneConfigurations</key>
+		<dict/>
+	</dict>
+
+	<!-- ── Launch screen (blank; avoids a missing-storyboard warning) ── -->
+	<key>UILaunchScreen</key>
+	<dict/>
+
+	<!-- ── Device / orientation ─────────────────────────────────────── -->
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+
+	<!-- ── App Transport Security ────────────────────────────────────── -->
+	<!-- LLM API calls go to api.anthropic.com / api.openai.com (HTTPS). -->
+	<!-- ATS defaults (HTTPS-only) are correct — no exceptions needed.   -->
+
+</dict>
+</plist>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+	<!-- HealthKit read access.
+	     Required for HKHealthStore.requestAuthorization() to succeed on device.
+	     Must also be enabled under Signing & Capabilities → HealthKit in Xcode,
+	     or configured in the Apple Developer portal under your App ID. -->
+	<key>com.apple.developer.healthkit</key>
+	<true/>
+
+
+</dict>
+</plist>

@@ -1,0 +1,63 @@
+# ─────────────────────────────────────────────────────────────
+# SECRETS — never commit real credentials
+# ─────────────────────────────────────────────────────────────
+# real API key lives here — copy from Secrets.sample.plist and fill in your key
+Config/Secrets.plist
+
+# ─────────────────────────────────────────────────────────────
+# Xcode user-specific files
+# ─────────────────────────────────────────────────────────────
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.xcworkspace/xcuserdata/
+*.pbxuser
+!default.pbxuser
+*.perspectivev3
+!default.perspectivev3
+
+# ─────────────────────────────────────────────────────────────
+# macOS
+# ─────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ─────────────────────────────────────────────────────────────
+# Swift Package Manager
+# ─────────────────────────────────────────────────────────────
+.build/
+Packages/
+Package.resolved
+*.resolved
+
+# ─────────────────────────────────────────────────────────────
+# CocoaPods (if ever added)
+# ─────────────────────────────────────────────────────────────
+Pods/
+*.xcworkspace
+!RunnerCoach.xcodeproj/project.xcworkspace
+
+# ─────────────────────────────────────────────────────────────
+# Fastlane (if ever added)
+# ─────────────────────────────────────────────────────────────
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# ─────────────────────────────────────────────────────────────
+# Claude Code local settings (personal paths / allowed commands)
+# ─────────────────────────────────────────────────────────────
+.claude/settings.local.json
+
+# ─────────────────────────────────────────────────────────────
+# Misc
+# ─────────────────────────────────────────────────────────────
+*.log
+*.tmp
